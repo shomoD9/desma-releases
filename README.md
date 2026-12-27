@@ -32,4 +32,4 @@ Desma takes its place and installs beside it. The older app and its designs in `
 
 In `~/Library/Application Support/Desma/`. To uninstall, delete the app. Delete that folder as well if you want your designs gone.
 
-This repository holds the releases only. The source code is private.
+This repository holds the releases only. The source is at [shomoD9/desma](https://github.com/shomoD9/desma), under MIT.
