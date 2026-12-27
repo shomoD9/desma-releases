@@ -22,7 +22,7 @@ To update, do the same again. The app shows when there is a new version.
 
 Open the app and press **Connect an agent**. It has the steps for Claude, Claude Code, Codex, Cursor and others.
 
-Claude Code can also use [the plugin](https://github.com/shomoD9/desma).
+Claude Code can also use [the plugin](https://github.com/shomoD9/design-machine).
 
 ## If you had Design Machine
 
@@ -32,4 +32,4 @@ Desma takes its place and installs beside it. The older app and its designs in `
 
 In `~/Library/Application Support/Desma/`. To uninstall, delete the app. Delete that folder as well if you want your designs gone.
 
-This repository holds the releases only. The source is at [shomoD9/desma](https://github.com/shomoD9/desma), under MIT.
+This repository holds the releases only. The source is at [shomoD9/design-machine](https://github.com/shomoD9/design-machine), under MIT.
