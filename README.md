@@ -1,6 +1,8 @@
 # Desma
 
-A Mac app where you and your agent work on the same designs. Free, and a 3.4 MB download.
+Free, local and blazingly fast graphic design toolset for you and your agent.
+
+A Mac app and a 3.4 MB download.
 
 <https://statemachines.app/desma>
 
